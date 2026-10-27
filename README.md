@@ -19,3 +19,5 @@ Repositório criado para registrar minha evolução na programação durante o B
 | 13 | [Reajuste de salário](13-reajuste-salarial-por-plano-de-carreira.c) |  Este módulo será responsável por calcular o novo salário de um funcionário baseado no seu código de cargo e na política de reajuste anual da empresa | Antigo: R$ 1212.00 Novo: R$ 1272.60 Diferença: R$ 60.60 |
 | 14 | [Calculadora de duração de eventos](14-calculadora-de-duracao-de-evento-(Minutos).c) | Módulo de cronometragem para uma plataforma que transmite maratonas de jogos e eventos ao vivo | Horário de início: 21 30 Horário de término: 23 52 Duração: 142 minutos |
 | 15 | [Conversor de unidades - 2](15-conversor-de-unidades-com-void.c) | Função que converte um valor em graus Celsius para Fahrenheit e Kelvin | Valor em Celsius: 100 Fahrenheit: 212.00 Kelvin: 373.15 |
+|16| [Calcular equação do 2° grau](16-calcular-raizes-de-uma-equacao-do-2°grau.c) | Programa que calcula as raízes de uma equação do 2° grau | Digite os valores de a, b , c 2 5 3 xa = -1.00 xb = -1.50 |
+
