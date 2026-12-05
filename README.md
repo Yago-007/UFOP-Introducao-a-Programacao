@@ -21,6 +21,6 @@ Repositório criado para registrar minha evolução na programação durante o B
 | 15 | [Conversor de unidades - 2](15-conversor-de-unidades-com-void.c) | Função que converte um valor em graus Celsius para Fahrenheit e Kelvin | Valor em Celsius: 100 Fahrenheit: 212.00 Kelvin: 373.15 |
 |16| [Calcular equação do 2° grau](16-calcular-raizes-de-uma-equacao-do-2°grau.c) | Programa que calcula as raízes de uma equação do 2° grau | Digite os valores de a, b , c 2 5 3 xa = -1.00 xb = -1.50 |
 |17| [Conversor de unidades de medida](17-converso-de-unidade-de-medida.c) | Programa que converte um valor em metros para: (i) jardas; (ii) pés; e (iii) polegadas. | Digite o valor em Metros: 0.3 Jardas: 0.328 Pés: 0.984 Polegadas: 11.811 |
-|18| [Programa que auxilia no cálculo de média de notas de alunos](18-programa-que-auxilie-no-calculo-de-media-de-notas-de-alunos.c) | Programa que auxilie o professor no cálculo de média de notas de alunos | Digite as notas do aluno: 4.5 6 A média das notas é 5.2 |
+|18| [Programa que auxilia no cálculo de média de notas de alunos](18-programa-que-auxilie-no-calculo-de%20media-de-notas-de-alunos.c) | Programa que auxilie o professor no cálculo de média de notas de alunos | Digite as notas do aluno: 4.5 6 A média das notas é 5.2 |
 
 
